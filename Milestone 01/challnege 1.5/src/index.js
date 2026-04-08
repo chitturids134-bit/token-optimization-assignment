@@ -1,4 +1,5 @@
 const express = require('express');
+require('dotenv').config();
 const { callAI } = require('./callAI');
 const fs = require('fs');
 const path = require('path');
